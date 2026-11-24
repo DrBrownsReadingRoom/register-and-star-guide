@@ -10,6 +10,7 @@ import { Sky } from "@/components/site/Sky";
 import { populatedShelves } from "@/lib/site-presentation";
 import { PensamientoBand } from "@/components/site/PensamientoBand";
 import { HIGHLIGHTS } from "@/content/highlights";
+import { DailyEssayBand } from "@/components/site/DailyEssayBand";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -101,12 +102,13 @@ function Index() {
       </section>
 
       <PensamientoBand initialDate={date} />
+      <DailyEssayBand initialDate={date} essays={essays} />
 
       <section className="sec wrap" aria-labelledby="highlights-h">
         <div className="sec-head">
           <p className="label gold">Highlights</p>
-          <h2 id="highlights-h">Nine doors into the Reading Room</h2>
-          <p>New here? Nine doors into the Reading Room, one for each of its main themes. Start anywhere.</p>
+          <h2 id="highlights-h">Ten doors into the Reading Room</h2>
+          <p>New here? Ten doors into the Reading Room, one for each of its main themes. Start anywhere.</p>
           <p>Science is always a developing, provisional template on the surface of Reality.</p>
           <p><em>Our papers and essays are somewhat akin to messages in a bottle. If you find one on a beach, we hope you enjoy reading it.</em></p>
         </div>
@@ -115,8 +117,12 @@ function Index() {
             <li key={entry.slug} className="row">
               <div className="min-w-0">
                 <p className="label gold">{entry.label}</p>
-                <h3 className="row-title"><Link to="/essays/$slug" params={{ slug: entry.slug }}>{entry.title}</Link></h3>
+                <h3 className="row-title">{entry.paper
+                  ? <Link to="/papers/$slug" params={{ slug: entry.slug }}>{entry.title}</Link>
+                  : <Link to="/essays/$slug" params={{ slug: entry.slug }}>{entry.title}</Link>}
+                </h3>
                 <p className="ex">{entry.excerpt}</p>
+                {entry.essaySlug && <Link to="/essays/$slug" params={{ slug: entry.essaySlug }}>With its essay →</Link>}
               </div>
             </li>
           ))}

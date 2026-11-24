@@ -1,6 +1,14 @@
 /** David’s highlights and short-thought introduction from his November 17 collection. */
 export const HIGHLIGHTS = [
   {
+    "label": "The foundation",
+    "slug": "the-other-end-of-the-telescope",
+    "paper": true,
+    "essaySlug": "postage-stamps-and-the-postal-service",
+    "title": "The Other End of the Telescope",
+    "excerpt": "Paper 32. Science studies the postage stamp, then describes the whole postal service from it."
+  },
+  {
     "label": "Start here",
     "slug": "back-to-earth",
     "title": "Back to Earth",

@@ -5,11 +5,11 @@ import library from "@/content/library/papers.json";
 const base = { no: "001", slug: "t", title: "T", abstract: "A", date: "2026-10-01" };
 
 describe("papers", () => {
-  it("holds all 29 supplied papers, preserving the missing Paper 25", () => {
-    expect(PAPERS).toHaveLength(29);
-    expect(PAPERS.map((p) => p.no)).toEqual(Array.from({ length: 30 }, (_, i) => String(i + 1).padStart(3, "0")).filter((no) => no !== "025"));
-    expect(PAPERS[0]!.title).toBe("Reality Exists, Knowledge Is Authored");
-    expect(PAPERS[21]!.title).toBe("Nothing to Understand");
+  it("holds all 33 supplied papers, preserving the missing Paper 25", () => {
+    expect(PAPERS).toHaveLength(33);
+    expect(PAPERS.map((p) => p.no)).toEqual(Array.from({ length: 34 }, (_, i) => String(i + 1).padStart(3, "0")).filter((no) => no !== "025"));
+    expect(PAPERS[0]?.title).toBe("Reality Exists, Knowledge Is Authored");
+    expect(PAPERS[21]?.title).toBe("Nothing to Understand");
   });
 
   it("has the full text of every listed paper", () => {

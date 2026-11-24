@@ -27,8 +27,8 @@ describe("David's collection on the site", () => {
   const bySlug = new Map(all.map((e) => [e.slug, e]));
 
   it("contains every essay from the file: 92 numbered essays The Road So Far and Nos. 93–97 (RR 095–099)", () => {
-    expect(library).toHaveLength(116);
-    expect(all).toHaveLength(117); // plus the welcome note from Substack
+    expect(library).toHaveLength(123);
+    expect(all).toHaveLength(124); // plus the welcome note from Substack
   });
 
   it("keeps the welcome note at 001 and Too Much of a Good Thing at 002, so the file's No. n is RR n+1", () => {
@@ -41,14 +41,16 @@ describe("David's collection on the site", () => {
   });
 
   it("shows an essay that is on Substack from Substack, with its Substack link", () => {
-    const t = bySlug.get("too-much-of-a-good-thing")!;
+    const t = bySlug.get("too-much-of-a-good-thing");
+    if (!t) throw new Error("Missing essay");
     expect(t.local).toBeUndefined();
     expect(t.body).toBe("From Substack.");
     expect(essayUrl(t)).toBe("https://davidrbrown1.substack.com/p/too-much-of-a-good-thing");
   });
 
   it("gives an essay that is only in the collection no Substack link", () => {
-    const e = bySlug.get("the-cosmic-ledger")!;
+    const e = bySlug.get("the-cosmic-ledger");
+    if (!e) throw new Error("Missing essay");
     expect(e.local).toBe(true);
     expect(e.date).toBe(LIBRARY_DATE);
     expect(essayUrl(e)).toBeUndefined();
@@ -58,13 +60,13 @@ describe("David's collection on the site", () => {
     const later = buildFullCatalogue([...FEED, post("cosmic-ledger-2", "The Cosmic Ledger", "2026-12-01")], ESSAY_META, library, DEFAULT_SHELF);
     const ledgers = later.filter((e) => e.title === "The Cosmic Ledger");
     expect(ledgers).toHaveLength(1);
-    expect(ledgers[0]!.no).toBe("003");
-    expect(ledgers[0]!.slug).toBe("cosmic-ledger-2");
+    expect(ledgers[0]?.no).toBe("003");
+    expect(ledgers[0]?.slug).toBe("cosmic-ledger-2");
   });
 
   it("numbers a brand-new Substack post after the collection", () => {
     const later = buildFullCatalogue([...FEED, post("brand-new", "Brand New", "2026-12-01")], ESSAY_META, library, DEFAULT_SHELF);
-    expect(later.find((e) => e.slug === "brand-new")?.no).toBe("118");
+    expect(later.find((e) => e.slug === "brand-new")?.no).toBe("125");
   });
 
   it("files every essay on one of the three shelves and keeps one featured piece", () => {

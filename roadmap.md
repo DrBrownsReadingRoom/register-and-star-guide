@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Apply David's November 24 file: seven essays (RR 118–124), Papers 31–34, fifteen Brain Quarks (P · 215–229), foundation highlight and revised daily selections; checked all new reading pages and essay ↔ paper links at desktop/mobile; 49 tests passed.
+
 - [x] Apply David's November 20 file: three essays (RR 115–117), Papers 29–30, six Brain Quarks (P · 209–214) and two wording fixes; 42 tests passed.
 
 - [x] Apply David's November 17 file: imported 12 essays, five papers (Paper 25 omitted as confirmed), 27 new thoughts and revised wording; updated four books, highlights and homepage/transcript links; verified catalogue search, essay-to-paper navigation and desktop/mobile pages; 37 tests passed.

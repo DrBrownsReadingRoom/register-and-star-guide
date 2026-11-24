@@ -224,12 +224,32 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "212", "text": "This is our reality . . . like it or not.", "added": "2026-11-20", "essaySlug": "this-is-our-reality-like-it-or-not"},
   {"no": "213", "text": "“Should” is a risky word in any language.", "added": "2026-11-20"},
   {"no": "214", "text": "Acceptable risk is a good place to start.", "added": "2026-11-20"},
+  {"no": "215", "text": "No one’s entitled to have what they want, we’re just lucky to keep what we have.", "added": "2026-11-24"},
+  {"no": "216", "text": "Scale is the framework of observation. What we see is actually how we’re looking. We see the claw, not the tiger.", "added": "2026-11-24", "essaySlug": "seeing-is-believing-maybe"},
+  {"no": "217", "text": "We use science talk to project credibility, but drug store words to convey meaning.", "added": "2026-11-24"},
+  {"no": "218", "text": "95% of the universe cosmology describes has never been seen, and may never be.", "added": "2026-11-24", "essaySlug": "seeing-is-believing-maybe"},
+  {"no": "219", "text": "Cosmology is like a rocket without fuel. It goes nowhere. Just there for the tourists.", "added": "2026-11-24", "essaySlug": "the-emperors-new-clothes"},
+  {"no": "220", "text": "Time is fundamental. Its measurement is emergent.", "added": "2026-11-24"},
+  {"no": "221", "text": "Repeating an observation proves the window is steady, not that the view is true.", "added": "2026-11-24"},
+  {"no": "222", "text": "If we can’t see it, we can’t use it. And vice versa.", "added": "2026-11-24"},
+  {"no": "223", "text": "This could be the best disclaimer for science: “Our theory requires . . .”", "added": "2026-11-24"},
+  {"no": "224", "text": "We don’t actually know what we know, but we’re certain we will when we know it.", "added": "2026-11-24"},
+  {"no": "225", "text": "Descartes: I think, therefore I am. Physics: We’ll know, therefore we’re sure.", "added": "2026-11-24"},
+  {"no": "226", "text": "The Universe didn’t begin with a Bang, it began with a Fact. What was it?", "added": "2026-11-24"},
+  {"no": "227", "text": "If the proton is timeless, nothing would actually exist. Fine kettle of fish.", "added": "2026-11-24"},
+  {"no": "228", "text": "Physics can’t explain why the left hand doesn’t know what the right hand is doing. It just keeps playing both hands.", "added": "2026-11-24"},
+  {"no": "229", "text": "The material world is time-limited matter in constant motion.", "added": "2026-11-24"},
 ];
 
-/** One-based day of year, using UTC so every visitor sees the same line. */
+/** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
 export function dailyPensamiento(date: Date, lines: readonly Pensamiento[] = PENSAMIENTOS): Pensamiento | undefined {
-  const day = Math.floor((Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) - Date.UTC(date.getUTCFullYear(), 0, 0)) / 86_400_000);
-  return lines.length ? lines[day % lines.length] : undefined;
+  if (!lines.length) return undefined;
+  const day = Math.floor(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) / 86_400_000);
+  if (day % 2 === 0) {
+    const recent = newestPensamientos([...lines]).slice(0, 12);
+    return recent[(day / 2) % recent.length];
+  }
+  return lines[(day * 7919) % lines.length];
 }
 
 export function newestPensamientos(lines: readonly Pensamiento[] = PENSAMIENTOS): Pensamiento[] {

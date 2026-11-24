@@ -28,15 +28,16 @@ describe("David's November 17 additions", () => {
   it("adds 27 unique thoughts with valid source essays", () => {
     const added = PENSAMIENTOS.filter((p) => p.added === "2026-11-17");
     expect(added).toHaveLength(27);
-    expect(new Set(PENSAMIENTOS.map((p) => p.text)).size).toBe(214);
+    expect(new Set(PENSAMIENTOS.map((p) => p.text)).size).toBe(PENSAMIENTOS.length);
     for (const line of added) {
       if (line.essaySlug) expect(library.some((e) => e.slug === line.essaySlug)).toBe(true);
     }
   });
 
   it("files each of the nine supplied highlights under a real essay", () => {
-    expect(HIGHLIGHTS).toHaveLength(9);
-    for (const entry of HIGHLIGHTS) expect(library.some((e) => e.slug === entry.slug)).toBe(true);
+    const essayHighlights = HIGHLIGHTS.filter((entry) => !entry.paper);
+    expect(essayHighlights).toHaveLength(9);
+    for (const entry of essayHighlights) expect(library.some((e) => e.slug === entry.slug)).toBe(true);
   });
 
   it("keeps all four proposed books unpublished", () => {

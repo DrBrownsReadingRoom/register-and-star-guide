@@ -25,7 +25,11 @@ export function PensamientoBand({ initialDate }: { initialDate: string }) {
           <h2 id="pensamiento-label" className="label gold">Brain Quarks · Thought for the day</h2>
           <p className="pensamiento-no tnum">P · {line.no}</p>
         </div>
-        <p className="pensamiento-daily">{line.text}</p>
+        <div>
+          <p className="pensamiento-daily">{line.text}</p>
+          {line.essaySlug && <Link to="/essays/$slug" params={{ slug: line.essaySlug }} className="pensamiento-link pensamiento-source">From the essay →</Link>}
+          {line.paperSlug && <Link to="/papers/$slug" params={{ slug: line.paperSlug }} className="pensamiento-link pensamiento-source">From the paper →</Link>}
+        </div>
         <Link to="/pensamientos" className="pensamiento-link">All of them →</Link>
       </div>
     </section>

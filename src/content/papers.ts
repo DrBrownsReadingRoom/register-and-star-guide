@@ -402,6 +402,66 @@ export const PAPERS: Paper[] = [
       ],
       "note": "Companion to [Paper 29](/papers/three-realms-without-escape)."
   },
+  {
+      "no": "031",
+      "slug": "the-emperors-new-clothes",
+      "title": "The Emperor’s New Clothes",
+      "subtitle": "Scale, Speculation and the Dead End in Modern Cosmology",
+      "kind": "A critique in the philosophy of science",
+      "abstract": "This paper offers no theory of the universe. It looks at the one modern cosmology already has, using cosmology’s own numbers and the words of its own founders. We start from a simple point: every observation is made at a particular scale, and every law of nature has been checked only over a particular range.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "date": "2026-11-24",
+      "readingMinutes": 15,
+      "essaySlugs": [
+          "seeing-is-believing-maybe",
+          "the-emperors-new-clothes"
+      ]
+  },
+  {
+      "no": "032",
+      "slug": "the-other-end-of-the-telescope",
+      "title": "The Other End of the Telescope",
+      "subtitle": "Human Scale, Insignificance and the Limits of Understanding",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "Science looks out through a telescope and reports what it sees. This paper turns the telescope around and looks at who is holding it. We argue that everything humans observe outside human scale reaches them reduced or enlarged to fit it: in size, speed, distance and time, and also in what a human mind and heart can take in.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "date": "2026-11-24",
+      "readingMinutes": 16,
+      "essaySlugs": [
+          "postage-stamps-and-the-postal-service"
+      ],
+      "note": "Companion to [Paper 30](/papers/form-and-understanding) and [Paper 31](/papers/the-emperors-new-clothes)."
+  },
+  {
+      "no": "033",
+      "slug": "fair-is-what-i-say",
+      "title": "Fair Is What I Say",
+      "subtitle": "Fairness Between Nature’s Law and Received Law",
+      "kind": "A proposal in moral and political philosophy",
+      "abstract": "Fairness is usually treated as a shared standard: something outside the parties to a dispute that both can appeal to and that can settle the dispute between them. We argue that it is nothing of the kind. Fairness is a subjective component of order.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "date": "2026-11-24",
+      "readingMinutes": 14,
+      "essaySlugs": [
+          "nobody-fights-fair",
+          "leviathan-redux"
+      ]
+  },
+  {
+      "no": "034",
+      "slug": "the-homemade-quilt",
+      "title": "The Homemade Quilt",
+      "subtitle": "Form, Scale and the Limits of Workable Understanding",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "Everything is limited by form and scale. Absolutely everything: cells, trees, bridges, people, institutions and theories. We propose a simple way to say where those limits fall for human understanding.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "date": "2026-11-24",
+      "readingMinutes": 10,
+      "essaySlugs": [
+          "the-best-question-gets-the-best-answer",
+          "the-homemade-quilt"
+      ]
+  },
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

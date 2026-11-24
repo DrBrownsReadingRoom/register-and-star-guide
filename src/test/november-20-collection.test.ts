@@ -22,7 +22,7 @@ describe("David's November 20 file", () => {
     expect(texts["form-and-understanding"]).toContain("## Abstract");
   });
   it("adds six thoughts as P · 209–214", () => {
-    expect(PENSAMIENTOS.at(-1)?.no).toBe("214");
+    expect(PENSAMIENTOS.filter((p) => p.added === "2026-11-20").map((p) => p.no)).toEqual(["209", "210", "211", "212", "213", "214"]);
     expect(PENSAMIENTOS.find((p) => p.no === "209")?.essaySlug).toBe("who-are-we-kidding");
   });
   it("applies David's revised wording", () => {
