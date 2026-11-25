@@ -239,6 +239,10 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "227", "text": "If the proton is timeless, nothing would actually exist. Fine kettle of fish.", "added": "2026-11-24"},
   {"no": "228", "text": "Physics can’t explain why the left hand doesn’t know what the right hand is doing. It just keeps playing both hands.", "added": "2026-11-24"},
   {"no": "229", "text": "The material world is time-limited matter in constant motion.", "added": "2026-11-24"},
+  {"no": "230", "text": "Time Limited, In Motion, Organized. The three faces of Matter.", "added": "2026-11-25", "essaySlug": "heres-how-it-might-work"},
+  {"no": "231", "text": "Over time, motion accumulates organization, and organization crushes itself.", "added": "2026-11-25", "essaySlug": "heres-how-it-might-work"},
+  {"no": "232", "text": "Everything has a schedule, not a clock. Clocks are tools, and only help if correctly used.", "added": "2026-11-25", "paperSlug": "the-three-faces-of-matter"},
+  {"no": "233", "text": "Respect what’s respectable. Reject what’s rejectable.", "added": "2026-11-25"},
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */

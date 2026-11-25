@@ -462,6 +462,22 @@ export const PAPERS: Paper[] = [
           "the-homemade-quilt"
       ]
   },
+  {
+      "no": "035",
+      "slug": "the-three-faces-of-matter",
+      "title": "The Three Faces of Matter",
+      "subtitle": "Time, Motion and Organization: A Foundational Reinterpretation",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "Since Descartes, matter has been defined by what it has. We propose a different definition: matter is what is time limited, in motion and organized. Over time, motion accumulates organization, and organization crushes itself.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "note": "Refines [Paper 17](/papers/the-candle-and-the-bonfire).",
+      "date": "2026-11-25",
+      "readingMinutes": 10,
+      "essaySlugs": [
+          "heres-how-it-might-work",
+          "death-certificates-for-the-darks"
+      ]
+  },
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

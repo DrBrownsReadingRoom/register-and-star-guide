@@ -10,12 +10,12 @@ import type { LibraryEssay } from "@/content/library";
 
 describe("David's November 24 collection", () => {
   it("adds Nos. 116–122 as RR 118–124 without reassigning earlier numbers", () => {
-    expect(library.filter((e) => Number(e.no) >= 118).map((e) => e.no)).toEqual(["118", "119", "120", "121", "122", "123", "124"]);
+    expect(library.filter((e) => Number(e.no) >= 118 && Number(e.no) <= 124).map((e) => e.no)).toEqual(["118", "119", "120", "121", "122", "123", "124"]);
     expect(library.find((e) => e.slug === "back-to-earth")?.no).toBe("092");
   });
 
   it("adds Papers 31–34, each with its complete text and valid short versions", () => {
-    const added = PAPERS.filter((p) => Number(p.no) >= 31);
+    const added = PAPERS.filter((p) => Number(p.no) >= 31 && Number(p.no) <= 34);
     expect(added.map((p) => p.no)).toEqual(["031", "032", "033", "034"]);
     const fullTexts: Record<string, string> = texts;
     for (const paper of added) {
@@ -44,10 +44,10 @@ describe("David's November 24 collection", () => {
 
   const essays: EssayCard[] = (library as LibraryEssay[]).map(({ body: _body, ...essay }) => ({ ...essay, date: "2026-11-24" }));
   it("walks backwards through numbered essays from November 18, 2026", () => {
-    expect(dailyEssay(new Date("2026-11-18T00:00:00Z"), essays)?.no).toBe("124");
-    expect(dailyEssay(new Date("2026-11-24T00:00:00Z"), essays)?.no).toBe("118");
-    expect(dailyEssay(new Date("2026-11-24T23:59:59Z"), essays)?.no).toBe("118");
-    expect(dailyEssay(new Date("2026-11-25T00:00:00Z"), essays)?.no).toBe("117");
+    expect(dailyEssay(new Date("2026-11-18T00:00:00Z"), essays)?.no).toBe("126");
+    expect(dailyEssay(new Date("2026-11-24T00:00:00Z"), essays)?.no).toBe("120");
+    expect(dailyEssay(new Date("2026-11-24T23:59:59Z"), essays)?.no).toBe("120");
+    expect(dailyEssay(new Date("2026-11-25T00:00:00Z"), essays)?.no).toBe("119");
   });
 
   it("wraps daily essays and handles an empty collection", () => {
