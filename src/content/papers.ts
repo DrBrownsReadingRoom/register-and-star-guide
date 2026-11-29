@@ -478,6 +478,21 @@ export const PAPERS: Paper[] = [
           "death-certificates-for-the-darks"
       ]
   },
+  {
+      "no": "036",
+      "slug": "the-ultimate-placeholder",
+      "title": "The Ultimate Placeholder",
+      "subtitle": "Mathematics, the First Second, and the Limits of Description",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "No evidence of any kind reaches us from the first second of the universe; the story of what came before is told in mathematics alone. Mathematics describes relationships among things, and where things end, mathematics ends.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "note": "Draws on [Paper 31](/papers/the-emperors-new-clothes) and [Paper 35](/papers/the-three-faces-of-matter).",
+      "date": "2026-11-28",
+      "readingMinutes": 14,
+      "essaySlugs": [
+          "the-final-betrayal"
+      ]
+  },
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

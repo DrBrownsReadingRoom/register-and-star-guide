@@ -243,6 +243,15 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "231", "text": "Over time, motion accumulates organization, and organization crushes itself.", "added": "2026-11-25", "essaySlug": "heres-how-it-might-work"},
   {"no": "232", "text": "Everything has a schedule, not a clock. Clocks are tools, and only help if correctly used.", "added": "2026-11-25", "paperSlug": "the-three-faces-of-matter"},
   {"no": "233", "text": "Respect what’s respectable. Reject what’s rejectable.", "added": "2026-11-25"},
+  {"no": "234", "text": "Particles aren’t fundamental at all. They’re results of resistance.", "added": "2026-11-28"},
+  {"no": "235", "text": "There’s no need to know what might be in the gap. It’s the pattern of the gaps that’s useful.", "added": "2026-11-28"},
+  {"no": "236", "text": "We’re growing the beans, not counting them.", "added": "2026-11-28"},
+  {"no": "237", "text": "Space is the field; the Universe is the farm.", "added": "2026-11-28"},
+  {"no": "238", "text": "Mathematics describes relationships among things. Where things end, mathematics ends.", "added": "2026-11-28", "paperSlug": "the-ultimate-placeholder"},
+  {"no": "239", "text": "Virtual is non-real. Particle is real. A virtual particle is spacetime redux.", "added": "2026-11-28"},
+  {"no": "240", "text": "We live on adjectives, not evidence.", "added": "2026-11-28"},
+  {"no": "241", "text": "Math is how we co-opt the origin of the Universe.", "added": "2026-11-28", "paperSlug": "the-ultimate-placeholder"},
+  {"no": "242", "text": "It would have been thoughtful for the Almighty to hand Moses an Eleventh Commandment to enforce the Fifth.", "added": "2026-11-28"},
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
