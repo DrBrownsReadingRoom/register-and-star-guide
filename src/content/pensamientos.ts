@@ -252,6 +252,10 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "240", "text": "We live on adjectives, not evidence.", "added": "2026-11-28"},
   {"no": "241", "text": "Math is how we co-opt the origin of the Universe.", "added": "2026-11-28", "paperSlug": "the-ultimate-placeholder"},
   {"no": "242", "text": "It would have been thoughtful for the Almighty to hand Moses an Eleventh Commandment to enforce the Fifth.", "added": "2026-11-28"},
+  {"no": "243", "text": "No one’s empowered to touch the hand of God.", "added": "2026-12-02", "essaySlug": "heres-what-we-failed-to-say"},
+  {"no": "244", "text": "Competition lets people find out for themselves where they stand.", "added": "2026-12-02"},
+  {"no": "245", "text": "History is orderly only because we can’t see all the miscalculations and random occurrences that clutter it.", "added": "2026-12-02"},
+  {"no": "246", "text": "Natural Selection doesn’t select, it allows. Environmental changes allow new mutations to survive.", "added": "2026-12-02"},
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */

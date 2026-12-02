@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as BooksRouteImport } from './routes/books'
+import { Route as MonographRouteImport } from './routes/monograph'
 import { Route as PensamientosRouteImport } from './routes/pensamientos'
 import { Route as EssaysIndexRouteImport } from './routes/essays.index'
 import { Route as EssaysSlugRouteImport } from './routes/essays.$slug'
@@ -32,6 +33,11 @@ const AboutRoute = AboutRouteImport.update({
 const BooksRoute = BooksRouteImport.update({
   id: '/books',
   path: '/books',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MonographRoute = MonographRouteImport.update({
+  id: '/monograph',
+  path: '/monograph',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PensamientosRoute = PensamientosRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/monograph': typeof MonographRoute
   '/pensamientos': typeof PensamientosRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/papers/$slug': typeof PapersSlugRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/monograph': typeof MonographRoute
   '/pensamientos': typeof PensamientosRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/papers/$slug': typeof PapersSlugRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/books': typeof BooksRoute
+  '/monograph': typeof MonographRoute
   '/pensamientos': typeof PensamientosRoute
   '/essays/$slug': typeof EssaysSlugRoute
   '/papers/$slug': typeof PapersSlugRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/monograph'
     | '/pensamientos'
     | '/essays/$slug'
     | '/papers/$slug'
@@ -116,6 +126,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/monograph'
     | '/pensamientos'
     | '/essays/$slug'
     | '/papers/$slug'
@@ -127,6 +138,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/books'
+    | '/monograph'
     | '/pensamientos'
     | '/essays/$slug'
     | '/papers/$slug'
@@ -139,6 +151,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   BooksRoute: typeof BooksRoute
+  MonographRoute: typeof MonographRoute
   PensamientosRoute: typeof PensamientosRoute
   EssaysSlugRoute: typeof EssaysSlugRoute
   PapersSlugRoute: typeof PapersSlugRoute
@@ -168,6 +181,13 @@ declare module '@tanstack/react-router' {
       path: '/books'
       fullPath: '/books'
       preLoaderRoute: typeof BooksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/monograph': {
+      id: '/monograph'
+      path: '/monograph'
+      fullPath: '/monograph'
+      preLoaderRoute: typeof MonographRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pensamientos': {
@@ -219,6 +239,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   BooksRoute: BooksRoute,
+  MonographRoute: MonographRoute,
   PensamientosRoute: PensamientosRoute,
   EssaysSlugRoute: EssaysSlugRoute,
   PapersSlugRoute: PapersSlugRoute,
