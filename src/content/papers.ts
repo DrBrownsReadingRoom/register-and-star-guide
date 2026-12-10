@@ -493,6 +493,48 @@ export const PAPERS: Paper[] = [
           "the-final-betrayal"
       ]
   },
+  {
+      "no": "037",
+      "slug": "the-weight-of-information",
+      "title": "The Weight of Information",
+      "subtitle": "Matter, Information and Motion: A Posit",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "Physics now speaks of information as if it were a substance of its own. Some say the universe is built out of it, that matter is what information looks like from the outside.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "note": "Refines [Paper 35](/papers/the-three-faces-of-matter). Draws on [Paper 36](/papers/the-ultimate-placeholder) and essay [No. 134](/essays/silly-quantum-not-settled-science).",
+      "date": "2026-12-10",
+      "readingMinutes": 13,
+      "essaySlugs": [
+            "silly-quantum-not-settled-science",
+            "upside-down"
+      ]
+  },
+  {
+      "no": "038",
+      "slug": "the-difference-between-is-and-isnt",
+      "title": "The Difference Between Is and Isn’t",
+      "subtitle": "Duration and Its Measure",
+      "kind": "An inquiry in natural philosophy",
+      "abstract": "Time is commonly spoken of as a single thing: a river that flows, a dimension that bends, a fabric woven with space. We propose instead that the word has long covered two different things, and that much of the difficulty in modern accounts of time comes from treating them as one.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "note": "Builds on [Paper 37](/papers/the-weight-of-information) and essay [No. 104](/essays/by-definition).",
+      "date": "2026-12-10",
+      "readingMinutes": 14,
+      "essaySlugs": [
+            "by-definition"
+      ]
+  },
+  {
+      "no": "039",
+      "slug": "negotiated-order",
+      "title": "Negotiated Order",
+      "subtitle": "Bits and Bobs of a Universe We May Never Need to Know",
+      "kind": "A proposal in natural philosophy",
+      "abstract": "Order is something we make before it is something we find. This paper holds that the instinct to build order out of sensory input is hardwired into consciousness, and that science runs on the same hardware with better tools.",
+      "credit": "Created by David Rees Brown. Described by Claude.",
+      "date": "2026-12-10",
+      "readingMinutes": 7
+  },
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

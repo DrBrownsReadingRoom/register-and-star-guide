@@ -256,6 +256,8 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "244", "text": "Competition lets people find out for themselves where they stand.", "added": "2026-12-02"},
   {"no": "245", "text": "History is orderly only because we can’t see all the miscalculations and random occurrences that clutter it.", "added": "2026-12-02"},
   {"no": "246", "text": "Natural Selection doesn’t select, it allows. Environmental changes allow new mutations to survive.", "added": "2026-12-02"},
+  {"no": "247", "text": "We’re the one thing in the Universe that isn’t eternally stupid.", "added": "2026-12-10"},
+  {"no": "248", "text": "Nothing can ever be perfect. Existence is a fact. Perfection is a perspective.", "added": "2026-12-10"},
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */

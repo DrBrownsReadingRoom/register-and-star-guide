@@ -6,7 +6,7 @@ import { MONOGRAPH } from "@/content/monograph";
 
 describe("David's December 2 additions", () => {
   it("adds file Nos. 126–129 as RR 128–131", () => {
-    expect(library.filter((e) => Number(e.no) >= 128).map((e) => e.slug)).toEqual([
+    expect(library.filter((e) => Number(e.no) >= 128 && Number(e.no) <= 131).map((e) => e.slug)).toEqual([
       "heres-what-we-failed-to-say", "quo-vadis-america", "science-maximus", "a-winter-solstice-elegy",
     ]);
   });
