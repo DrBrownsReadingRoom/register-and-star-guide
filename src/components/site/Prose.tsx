@@ -27,6 +27,7 @@ function link(label: string, href: string, key: string): ReactNode {
         {label}
       </a>
     );
+  if (href.startsWith("/")) return <a key={key} href={href}>{label}</a>;
   return label;
 }
 

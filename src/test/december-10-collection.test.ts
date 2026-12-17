@@ -6,7 +6,7 @@ import { findPaper } from "@/content/papers";
 
 describe("David's December 10 additions", () => {
   it("adds file Nos. 130–134 as RR 132–136", () => {
-    expect(library.filter((e) => Number(e.no) >= 132).map((e) => e.no)).toEqual(["132", "133", "134", "135", "136"]);
+    expect(library.filter((e) => Number(e.no) >= 132 && Number(e.no) <= 136).map((e) => e.no)).toEqual(["132", "133", "134", "135", "136"]);
   });
 
   it("adds Papers 37–39 with their full texts", () => {

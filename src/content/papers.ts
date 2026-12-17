@@ -533,8 +533,136 @@ export const PAPERS: Paper[] = [
       "abstract": "Order is something we make before it is something we find. This paper holds that the instinct to build order out of sensory input is hardwired into consciousness, and that science runs on the same hardware with better tools.",
       "credit": "Created by David Rees Brown. Described by Claude.",
       "date": "2026-12-10",
-      "readingMinutes": 7
+      "readingMinutes": 7,
+      "essaySlugs": [
+            "from-eden-to-palomar"
+      ]
   },
+{
+    "no": "040",
+    "slug": "the-universe-has-no-ears",
+    "title": "The Universe Has No Ears",
+    "subtitle": "Fine-Tuning, the Constants and the History That Set Them",
+    "kind": "A critique in natural philosophy",
+    "abstract": "The fine-tuning argument holds that a handful of nature’s constants are set with astonishing precision, so that the smallest change would leave a universe without stars, chemistry or life. From that it concludes either that someone set the dials or that there are countless universes and we live in one of the lucky ones.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 38](/papers/the-difference-between-is-and-isnt) and [Paper 39](/papers/negotiated-order).",
+    "date": "2026-12-17",
+    "readingMinutes": 13,
+    "essaySlugs": [
+      "reductio-ad-absurdum",
+      "e-equals-m"
+    ]
+  },
+{
+    "no": "041",
+    "slug": "imagined-explanations",
+    "title": "Imagined Explanations",
+    "subtitle": "Particles, Inference and the Point With No Size",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Particles are inferred, never observed. Every particle in physics was introduced to explain a set of effects, a glow, a bend, a trail of droplets, a click in a counter, and every one is known to us only through effects of that kind.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 37](/papers/the-weight-of-information) and [Paper 39](/papers/negotiated-order). Companion essay [No. 136](/essays/faeries-and-quantum-particles).",
+    "date": "2026-12-17",
+    "readingMinutes": 14,
+    "essaySlugs": [
+      "faeries-and-quantum-particles",
+      "random-result",
+      "an-evenings-cosmos"
+    ]
+  },
+{
+    "no": "042",
+    "slug": "finding-order-and-inventing-it",
+    "title": "Finding Order and Inventing It",
+    "subtitle": "Survival, Temptation and the Reduction of Reality",
+    "kind": "A critique in natural philosophy",
+    "abstract": "We can’t function on Reality as data. We must reduce it to order.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 39](/papers/negotiated-order). Combines essays [No. 140](/essays/from-eden-to-palomar) and [No. 141](/essays/the-occasional-knot).",
+    "date": "2026-12-17",
+    "readingMinutes": 11,
+    "essaySlugs": [
+      "from-eden-to-palomar",
+      "the-occasional-knot",
+      "an-evenings-cosmos"
+    ]
+  },
+{
+    "no": "043",
+    "slug": "organizational-entropy",
+    "title": "Organizational Entropy",
+    "subtitle": "Band Nature, Hive Values and the Running Down of Order",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Humans are the only life form that builds contradictions into its own system. This paper traces the main contradiction to a mismatch of scale.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 42](/papers/finding-order-and-inventing-it). Companion essay [No. 142](/essays/organizational-entropy).",
+    "date": "2026-12-17",
+    "readingMinutes": 13,
+    "essaySlugs": [
+      "organizational-entropy"
+    ]
+  },
+{
+    "no": "044",
+    "slug": "hiding-in-plain-sight",
+    "title": "Hiding in Plain Sight",
+    "subtitle": "Space as a Material Medium",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Space is the most obvious feature of Reality and the most neglected. Physics describes it as empty, then credits it with bending, stretching, expanding and holding most of the universe’s energy.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 2](/papers/the-singular-field-space-as-a-material-medium).",
+    "date": "2026-12-17",
+    "readingMinutes": 8,
+    "essaySlugs": [
+      "its-the-scale-stupid"
+    ]
+  },
+{
+    "no": "045",
+    "slug": "the-paradox-of-paradoxes",
+    "title": "The Paradox of Paradoxes",
+    "subtitle": "Order, Mismatch and the Prefrontal Time Bomb",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Every other species meets extinction when its environment moves away from it. This paper proposes that human beings are the first species to move their environment away from themselves, and to do it faster than any creature can follow.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 152](/essays/the-paradox-of-paradoxes). Builds on [Paper 44](/papers/hiding-in-plain-sight).",
+    "date": "2026-12-17",
+    "readingMinutes": 9,
+    "essaySlugs": [
+      "the-paradox-of-paradoxes"
+    ]
+  },
+{
+    "no": "046",
+    "slug": "fault-lines-and-breaking-points",
+    "title": "Fault Lines and Breaking Points",
+    "subtitle": "Structure, Resistance and the Life Cycle of Organizations",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Everything has a breaking point. This paper starts from the behavior of physical structure under load and carries it into organizations, which are structure in four dimensions.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Builds on [Paper 43](/papers/organizational-entropy).",
+    "date": "2026-12-17",
+    "readingMinutes": 8,
+    "essaySlugs": [
+      "push-back"
+    ]
+  },
+{
+    "no": "047",
+    "slug": "everything-is-outgrowing-itself",
+    "title": "Everything Is Outgrowing Itself",
+    "subtitle": "The Connected Earth as One Organization",
+    "kind": "A critique in natural philosophy",
+    "abstract": "Paper 46 argued that organizations are structures in four dimensions, that they grow by serving their clients and die by serving their owners, and that the only resistance that has ever corrected one came from outside. This paper carries the frame to its largest case: an informationally connected Earth, treated as a single organization.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 156](/essays/one-world-whether-we-like-it-or-not). Builds on [Paper 46](/papers/fault-lines-and-breaking-points).",
+    "date": "2026-12-17",
+    "readingMinutes": 7,
+    "essaySlugs": [
+      "one-world-whether-we-like-it-or-not"
+    ]
+  }
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

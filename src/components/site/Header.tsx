@@ -4,7 +4,7 @@ import { SITE } from "@/config/site";
 import { PAPERS } from "@/content/papers";
 import { Emblem } from "./Emblem";
 
-type NavItem = { label: string; to: "/" | "/essays" | "/papers" | "/monograph" | "/pensamientos" | "/books" | "/about"; exact?: boolean };
+type NavItem = { label: string; to: "/" | "/essays" | "/papers" | "/monograph" | "/pensamientos" | "/mini-essays" | "/books" | "/about"; exact?: boolean };
 
 const NAV: NavItem[] = [
   { label: "The Room", to: "/", exact: true },
@@ -13,6 +13,7 @@ const NAV: NavItem[] = [
   ...(PAPERS.length > 0 ? [{ label: "Papers", to: "/papers" } as NavItem] : []),
   { label: "Monograph", to: "/monograph" },
   { label: "Brain Quarks", to: "/pensamientos" },
+  { label: "Mini Essays", to: "/mini-essays" },
   { label: "Books", to: "/books" },
   { label: "About David", to: "/about" },
 ];

@@ -110,6 +110,8 @@ function Index() {
           <h2 id="highlights-h">Ten doors into the Reading Room</h2>
           <p>New here? Ten doors into the Reading Room, one for each of its main themes. Start anywhere.</p>
           <p>Science is always a developing, provisional template on the surface of Reality.</p>
+          <p><em>We live on an inland lake. Our laws, our clocks and our measures were made for its shores. The ocean beyond has no shore, and no one can survive there long enough to know it. The indifference of Reality is fundamental. Nothing is on our side.</em></p>
+          <p><strong>Descartes was wrong. I am, therefore I am.</strong></p>
           <p><em>Our papers and essays are somewhat akin to messages in a bottle. If you find one on a beach, we hope you enjoy reading it.</em></p>
         </div>
         <ol className="ledger">

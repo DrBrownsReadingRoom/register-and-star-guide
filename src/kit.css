@@ -80,6 +80,12 @@
 .pensamiento-source{display:inline-block;margin-top:16px}
 @media(max-width:760px){.pensamiento-band-in{grid-template-columns:1fr;gap:24px;padding-block:44px}.pensamiento-daily{font-size:24px;justify-self:start}.pensamiento-link{justify-self:start}.pensamiento-row{grid-template-columns:1fr;gap:12px;padding-block:28px}.pensamiento-text{font-size:26px}}
 
+/* ---------- mini essays ---------- */
+.mini-essays-list{list-style:none;margin:0;padding:0}
+.mini-essay{max-width:760px;padding-block:48px;border-bottom:1px solid var(--rule)}
+.mini-essay h2{font-size:clamp(30px,4vw,44px);font-weight:500;margin-top:14px}
+.mini-essay .essay-body{margin-top:28px}
+
 /* ---------- shelves ---------- */
 .shelves-band{background:var(--parchment);border-block:1px solid var(--rule)}
 .shelf{position:relative;display:flex;align-items:flex-end;gap:6px;padding:0 clamp(8px,3vw,32px);min-height:380px}

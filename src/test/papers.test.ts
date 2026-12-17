@@ -5,9 +5,9 @@ import library from "@/content/library/papers.json";
 const base = { no: "001", slug: "t", title: "T", abstract: "A", date: "2026-10-01" };
 
 describe("papers", () => {
-  it("holds all 33 supplied papers, preserving the missing Paper 25", () => {
-    expect(PAPERS).toHaveLength(38);
-    expect(PAPERS.map((p) => p.no)).toEqual(Array.from({ length: 39 }, (_, i) => String(i + 1).padStart(3, "0")).filter((no) => no !== "025"));
+  it("holds all supplied papers, preserving the missing Paper 25", () => {
+    expect(PAPERS).toHaveLength(46);
+    expect(PAPERS.map((p) => p.no)).toEqual(Array.from({ length: 47 }, (_, i) => String(i + 1).padStart(3, "0")).filter((no) => no !== "025"));
     expect(PAPERS[0]?.title).toBe("Reality Exists, Knowledge Is Authored");
     expect(PAPERS[21]?.title).toBe("Nothing to Understand");
   });

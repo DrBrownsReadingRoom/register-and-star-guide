@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Apply David's December 17 file: 25 essays (RR 137–161), Papers 40–47, revised Paper 39, 28 Brain Quarks (P · 249–276), the Leviathan graphic essay, new homepage wording and the Mini Essays page; all 65 tests passed and every new page checked at desktop and mobile sizes.
+
 - [x] Apply David's November 24 file: seven essays (RR 118–124), Papers 31–34, fifteen Brain Quarks (P · 215–229), foundation highlight and revised daily selections; checked all new reading pages and essay ↔ paper links at desktop/mobile; 49 tests passed.
 
 - [x] Apply David's November 20 file: three essays (RR 115–117), Papers 29–30, six Brain Quarks (P · 209–214) and two wording fixes; 42 tests passed.
