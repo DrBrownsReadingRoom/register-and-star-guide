@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Catch up to David's essay No. 167 and Paper 49 (December 17, by Claude): eight essays (RR 162–169, file Nos. 160–167), Papers 48–49, thirty Brain Quarks (P · 277–306) and Mini Essay No. 2 "One Story"; count checks updated; all 69 tests passed and the production build succeeded.
+
 - [x] Apply David's December 17 file: 25 essays (RR 137–161), Papers 40–47, revised Paper 39, 28 Brain Quarks (P · 249–276), the Leviathan graphic essay, new homepage wording and the Mini Essays page; all 65 tests passed, every new reading page checked at desktop size, and Mini Essays, artwork and homepage wording checked at phone size.
 
 - [x] Apply David's November 24 file: seven essays (RR 118–124), Papers 31–34, fifteen Brain Quarks (P · 215–229), foundation highlight and revised daily selections; checked all new reading pages and essay ↔ paper links at desktop/mobile; 49 tests passed.

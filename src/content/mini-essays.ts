@@ -21,4 +21,10 @@ Women, Option #1 prepare dinner and have offspring. Option #2 gets replaced by s
 
 Luckily for us, Options #1 were generally preferred!`,
   },
+  {
+    no: "002",
+    title: "One Story",
+    dateLabel: "December 13, 2026",
+    body: `The Universe is a single phenomenon, bookended by singularities. One story, one set of laws with endless applications.`,
+  },
 ];
