@@ -663,6 +663,37 @@ export const PAPERS: Paper[] = [
       "one-world-whether-we-like-it-or-not"
     ]
   }
+,
+{
+    "no": "048",
+    "slug": "who-needs-a-big-bang-after-all",
+    "title": "Who Needs a Big Bang After All?",
+    "subtitle": "A Chain of Reasoning from the Impossibility of Nothing",
+    "kind": "A critique in natural philosophy",
+    "abstract": "This paper begins with an equivalence: a quantum quark and a brain quark, a flicker in matter and a flicker of thought, may be the same potential acting at two scales. One quark, the spark.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 164](/essays/one-quark-the-spark). Builds on [Paper 44](/papers/hiding-in-plain-sight) and essays [No. 161](/essays/nothing-is-impossible) and [No. 162](/essays/what-if).",
+    "date": "2026-12-17",
+    "readingMinutes": 7,
+    "essaySlugs": [
+      "one-quark-the-spark"
+    ]
+  },
+{
+    "no": "049",
+    "slug": "principles-of-a-practical-natural-philosophy",
+    "title": "Principles of a Practical Natural Philosophy",
+    "subtitle": "What the Reading Room Holds, from the Ground Up",
+    "kind": "A critique in natural philosophy",
+    "abstract": "This paper sets down, in one place, the principles worked out across the Reading Room’s essays and papers. Thirty-six principles are grouped from the ground up: what exists, what matter does, what observing involves, what can be known, where science divides, what life adds, and what is left to steer by.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 167](/essays/a-place-too-far). Gathers the principles worked out across the Papers and essays, with [Paper 48](/papers/who-needs-a-big-bang-after-all) closest at hand.",
+    "date": "2026-12-17",
+    "readingMinutes": 26,
+    "essaySlugs": [
+      "a-place-too-far"
+    ]
+  }
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;
