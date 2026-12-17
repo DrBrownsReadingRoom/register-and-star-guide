@@ -694,6 +694,37 @@ export const PAPERS: Paper[] = [
       "a-place-too-far"
     ]
   }
+,
+{
+    "no": "050",
+    "slug": "the-birth-of-life-paper",
+    "title": "The Birth of Life",
+    "subtitle": "Differentiating Life from Matter: Purpose and the Practical Origin of Inquiry",
+    "kind": "A critique in natural philosophy",
+    "abstract": "This paper sets out where Life parts company with Matter, and what follows from the parting. Life and Matter share every ingredient; nothing in a living thing came from anywhere else.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 168](/essays/the-birth-of-life). Builds on [Paper 48](/papers/who-needs-a-big-bang-after-all) and [Paper 49](/papers/principles-of-a-practical-natural-philosophy).",
+    "date": "2026-12-17",
+    "readingMinutes": 12,
+    "essaySlugs": [
+      "the-birth-of-life"
+    ]
+  },
+{
+    "no": "051",
+    "slug": "only-when-it-is",
+    "title": "Only When It Is",
+    "subtitle": "Events, Stories and the Limits of Preparation",
+    "kind": "A critique in natural philosophy",
+    "abstract": "This paper argues that an event exists only while it is happening, and draws one practical conclusion from that position: the stories living things tell about the past and the future can prepare them for events but can never control them. We begin with the metaphysical claim and show that it treats every observation, every memory and every record as a present event pointing at an absence.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 169](/essays/it-is-what-it-is). Builds on [Paper 49](/papers/principles-of-a-practical-natural-philosophy) and [Paper 50](/papers/the-birth-of-life-paper).",
+    "date": "2026-12-17",
+    "readingMinutes": 9,
+    "essaySlugs": [
+      "it-is-what-it-is"
+    ]
+  }
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

@@ -315,7 +315,11 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "303", "text": "Fiction is the word, not the event.", "added": "2026-12-17"},
   {"no": "304", "text": "A singularity is a game that can’t be played.", "added": "2026-12-17"},
   {"no": "305", "text": "When the math stops working, you’re already there.", "added": "2026-12-17"},
-  {"no": "306", "text": "Smashing protons to see what’s inside is catching fish with a hand grenade.", "added": "2026-12-17"}
+  {"no": "306", "text": "Smashing protons to see what’s inside is catching fish with a hand grenade.", "added": "2026-12-17"},
+  {"no": "307", "text": "Cosmologically speaking, Life is a minor embarrassment.", "added": "2026-12-17"},
+  {"no": "308", "text": "The universe doesn’t make, it embodies.", "added": "2026-12-17"},
+  {"no": "309", "text": "Life: unyielding order traded for flexibility.", "added": "2026-12-17", "essaySlug": "the-birth-of-life"},
+  {"no": "310", "text": "Only the instant is certain. And only for an instant.", "added": "2026-12-17", "essaySlug": "it-is-what-it-is"}
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
