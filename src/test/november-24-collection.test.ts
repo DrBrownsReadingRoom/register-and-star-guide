@@ -44,10 +44,10 @@ describe("David's November 24 collection", () => {
 
   const essays: EssayCard[] = (library as LibraryEssay[]).map(({ body: _body, ...essay }) => ({ ...essay, date: "2026-11-24" }));
   it("walks backwards through numbered essays from November 18, 2026", () => {
-    expect(dailyEssay(new Date("2026-11-18T00:00:00Z"), essays)?.no).toBe("171");
-    expect(dailyEssay(new Date("2026-11-24T00:00:00Z"), essays)?.no).toBe("165");
-    expect(dailyEssay(new Date("2026-11-24T23:59:59Z"), essays)?.no).toBe("165");
-    expect(dailyEssay(new Date("2026-11-25T00:00:00Z"), essays)?.no).toBe("164");
+    expect(dailyEssay(new Date("2026-11-18T00:00:00Z"), essays)?.no).toBe("172");
+    expect(dailyEssay(new Date("2026-11-24T00:00:00Z"), essays)?.no).toBe("166");
+    expect(dailyEssay(new Date("2026-11-24T23:59:59Z"), essays)?.no).toBe("166");
+    expect(dailyEssay(new Date("2026-11-25T00:00:00Z"), essays)?.no).toBe("165");
   });
 
   it("wraps daily essays and handles an empty collection", () => {

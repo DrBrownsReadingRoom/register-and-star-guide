@@ -319,7 +319,17 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "307", "text": "Cosmologically speaking, Life is a minor embarrassment.", "added": "2026-12-17"},
   {"no": "308", "text": "The universe doesn’t make, it embodies.", "added": "2026-12-17"},
   {"no": "309", "text": "Life: unyielding order traded for flexibility.", "added": "2026-12-17", "essaySlug": "the-birth-of-life"},
-  {"no": "310", "text": "Only the instant is certain. And only for an instant.", "added": "2026-12-17", "essaySlug": "it-is-what-it-is"}
+  {"no": "310", "text": "Only the instant is certain. And only for an instant.", "added": "2026-12-17", "essaySlug": "it-is-what-it-is"},
+  {"no": "311", "text": "Nothing can’t move.", "added": "2026-12-18"},
+  {"no": "312", "text": "The answer will always be an assumption, until it isn’t.", "added": "2026-12-18"},
+  {"no": "313", "text": "Life stipulates purpose. Matter doesn’t disclose its.", "added": "2026-12-18", "essaySlug": "one-rule-for-everything"},
+  {"no": "314", "text": "One is artifact. Two is observed.", "added": "2026-12-18", "essaySlug": "one-rule-for-everything"},
+  {"no": "315", "text": "Purpose is a fiction, a useful idiot for thinkers.", "added": "2026-12-18", "essaySlug": "one-rule-for-everything"},
+  {"no": "316", "text": "Words can do so much if you let them.", "added": "2026-12-18"},
+  {"no": "317", "text": "Life looks like an exception. Humanity insists it is one.", "added": "2026-12-18", "essaySlug": "one-rule-for-everything"},
+  {"no": "318", "text": "Nothing cannot exist. Level, stationary and stable exist only as points, never as states.", "added": "2026-12-19"},
+  {"no": "319", "text": "Motion is either attracting or attacking structure.", "added": "2026-12-19", "essaySlug": "one-rule-for-everything"},
+  {"no": "320", "text": "What is is. What’s seen is random.", "added": "2026-12-19"}
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
