@@ -7,7 +7,7 @@ export const PURPOSE: string[] = [
   "Philosophy was the compass of Science. Without it, science becomes pointless.",
   "The irony is that the more the universe of information expands, the more we need direction, and direction can’t be found with eyes on the instruments.",
   "The potential scope of philosophy grows with each new possibility.",
-  "Technology sings a sweet song: more data, faster answers, finer instruments, and the promise that if we only keep listening, the questions will answer themselves. Odysseus’s crew plugged their ears with wax. He had himself lashed to the mast instead, so he could hear the sirens and live. He didn’t refuse the song. He refused to let it do the steering.",
+  "Technology sings a sweet song: more data, faster answers, finer instruments, and the promise that if we only keep listening, the questions will answer themselves. Odysseus plugged his crew’s ears with wax. Then he had himself lashed to the mast, so he could hear the Sirens and live. He didn’t refuse the song. He refused to let it do the steering.",
   "Someone has to stay lashed to the mast.",
   "So we work the way the old natural philosophers worked. Metaphysics comes first. We reason from what can be observed, keep the right to doubt, and critique the theories everyone takes for granted.",
   "We offer ideas, not facts.",
