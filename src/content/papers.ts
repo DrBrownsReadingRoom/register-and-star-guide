@@ -725,6 +725,22 @@ export const PAPERS: Paper[] = [
       "it-is-what-it-is"
     ]
   }
+,
+{
+    "no": "052",
+    "slug": "one-law-beneath-all-others",
+    "title": "One Law, Beneath All Others",
+    "subtitle": "Conflict, Sequence and the Common Behavior of Matter and Life",
+    "kind": "A critique in natural philosophy",
+    "abstract": "We propose that one law runs beneath every other law we know: everything, from a quark to a supernova, shows the same behavior.",
+    "credit": "Created by David Rees Brown. Described by Claude.",
+    "note": "Companion essay [No. 170](/essays/one-rule-for-everything). Builds on [Paper 49](/papers/principles-of-a-practical-natural-philosophy), [Paper 50](/papers/the-birth-of-life-paper) and [Paper 51](/papers/only-when-it-is).",
+    "date": "2026-12-19",
+    "readingMinutes": 11,
+    "essaySlugs": [
+      "one-rule-for-everything"
+    ]
+  }
 ];
 /** An outside host or a PDF if one is set; otherwise the paper's own page on this site. */
 export const paperHref = (p: Paper) => p.url ?? p.pdf ?? `/papers/${p.slug}`;

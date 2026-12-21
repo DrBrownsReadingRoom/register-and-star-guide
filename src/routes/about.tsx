@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SITE } from "@/config/site";
 import { BIO_ASK_LEAD, BIO_BODY, BIO_LEAD, BIO_QUESTION, BIO_SHORT } from "@/content/bio";
+import { PURPOSE, PURPOSE_TITLE } from "@/content/purpose";
 const portraitAsset = { url: "/images/david-rees-brown.jpg" };
 
 export const Route = createFileRoute("/about")({
@@ -45,6 +46,8 @@ function AboutPage() {
             <li key={t}><div><b>{t}</b><span>{d}</span></div></li>
           ))}
         </ol>
+        <h2 id="purpose" style={{ fontSize: 30, fontWeight: 500, marginTop: 44 }}>{PURPOSE_TITLE}</h2>
+        {PURPOSE.map((para, i) => (i === 0 ? <p key={i} className="lead">{para}</p> : <p key={i}>{para}</p>))}
         <div className="about-links">
           <a href={SITE.substack} {...ext} className="btn btn-primary">Follow on Substack <span aria-hidden="true">↗</span></a>
         </div>
