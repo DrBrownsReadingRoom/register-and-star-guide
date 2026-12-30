@@ -87,7 +87,12 @@ function Index() {
 
       {newBook && (
         <section className="sec wrap" aria-labelledby="book-h">
-          <div className="featured is-solo">
+          <div className={newBook.coverImage ? "featured" : "featured is-solo"}>
+            {newBook.coverImage && (
+              <Link to="/books" className="mx-auto block w-[min(320px,70vw)]">
+                <img src={newBook.coverImage} alt={`Front cover of ${newBook.title}`} width={800} height={1280} className="block h-auto w-full shadow-[18px_22px_36px_-14px_rgba(7,29,48,0.55)]" />
+              </Link>
+            )}
             <div className="feat-text">
               <p className="label gold">Just released · Now on Amazon</p>
               <h2 id="book-h" className="feat-title">

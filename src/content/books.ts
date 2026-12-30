@@ -25,6 +25,7 @@ export const BOOKS: Book[] = [
     status: "available",
     amazonUrl: SITE.amazonBook,
     kindleUrl: SITE.amazonKindle,
+    coverImage: "/images/shoreline-cover.jpg",
   },
   {
     title: "A Compass for the Voyage",
