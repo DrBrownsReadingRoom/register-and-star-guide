@@ -103,6 +103,7 @@ function Index() {
               <div className="actions">
                 {newBook.amazonUrl && <a href={newBook.amazonUrl} {...ext} className="btn btn-primary">Buy on Amazon <span aria-hidden="true">↗</span></a>}
                 <Link to="/books" className="btn btn-secondary">About the book <span className="arr" aria-hidden="true">→</span></Link>
+                <a href="/can-nothing-bang.html" className="btn btn-secondary">Can Nothing Bang? <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>

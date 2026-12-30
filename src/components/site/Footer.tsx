@@ -40,6 +40,7 @@ export function Footer() {
             <li><a href={SITE.substack} {...ext} className={colLink}>Substack ↗</a></li>
             <li><a href={substackArchive} {...ext} className={colLink}>Essay archive ↗</a></li>
             <li><Link to="/books" className={colLink}>Books</Link></li>
+            <li><a href="/can-nothing-bang.html" className={colLink}>Can Nothing Bang? →</a></li>
           </ul>
         </nav>
         <nav aria-label="Shelves">
