@@ -31,7 +31,7 @@ function BooksPage() {
       {BOOKS.map((b, i) => (
         <div key={b.title} className="bindery">
           <div className="book3d">
-            <div className="book" aria-hidden="true">
+            <div className="book" aria-hidden="true" style={b.coverImage ? { aspectRatio: "5 / 8" } : undefined}>
               <div className="spine-face" />
               {b.coverImage ? (
                 <img className="cover" src={b.coverImage} alt="" style={{ padding: 0, objectFit: "cover" }} />
