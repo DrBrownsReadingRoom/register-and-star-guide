@@ -1,3 +1,5 @@
+import { SITE } from "@/config/site";
+
 export interface Book {
   title: string;
   subtitle: string;
@@ -15,13 +17,14 @@ export interface Book {
 export const BOOKS: Book[] = [
   {
     title: "A Shoreline Without a Chart",
-    subtitle: "David Rees Brown",
-    description: "David Rees Brown. On its way to Amazon.",
-    formats: [],
-    year: "",
+    subtitle: "A linked collection of essays on physics, reality and the right to ask",
+    description: "Linked essays on Space, Time, matter, the Big Bang, consciousness and the authority of science. No equations, but no compromises. They ask whether “nothing” can bang, whether dark matter is a discovery or a placeholder, and whether the chart has been mistaken for the shore.",
+    formats: ["Paperback"],
+    year: "December 2026",
     publisher: "",
-    status: "in-preparation",
-    statusLabel: "Coming soon",
+    status: "available",
+    amazonUrl: SITE.amazonBook,
+    kindleUrl: SITE.amazonKindle,
   },
   {
     title: "A Compass for the Voyage",
