@@ -42,7 +42,7 @@ describe("David's November 17 additions", () => {
 
   it("keeps all four proposed books unpublished", () => {
     expect(BOOKS.map((b) => b.title)).toEqual(["A Shoreline Without a Chart", "A Compass for the Voyage", "A Binary View of Reality", "The War Without End"]);
-    expect(BOOKS.map((b) => b.status)).toEqual(Array(4).fill("in-preparation"));
+    expect(BOOKS.map((b) => b.status)).toEqual(["available", "in-preparation", "in-preparation", "in-preparation"]);
     expect(BOOKS[2]?.statusLabel).toBe("Spring 2027");
   });
 });

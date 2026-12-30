@@ -4,12 +4,9 @@ import { ESSAYS } from "@/content/essays";
 import { canPurchaseBook, populatedShelves } from "@/lib/site-presentation";
 
 describe("publication and shelf availability", () => {
-  it("keeps the unpublished book in preparation and unavailable for purchase", () => {
-    expect(BOOKS[0]?.status).toBe("in-preparation");
-    expect(BOOKS.map(canPurchaseBook)).toEqual([false, false, false, false]);
-    const book = BOOKS[0];
-    if (!book) throw new Error("Expected the Reading Room book");
-    expect(canPurchaseBook({ ...book, status: "available" })).toBe(true);
+  it("offers only the released book for purchase, with a real Amazon link", () => {
+    expect(BOOKS.map(canPurchaseBook)).toEqual([true, false, false, false]);
+    expect(BOOKS[0]?.amazonUrl).toBe("https://www.amazon.com/dp/B0HX35XCCT");
   });
 
   it("hides any homepage shelf with zero essays", () => {

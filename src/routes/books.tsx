@@ -8,9 +8,9 @@ export const Route = createFileRoute("/books")({
   head: () => ({
     meta: [
       { title: "The Bindery — Books by David Rees Brown" },
-      { name: "description", content: "A Shoreline Without a Chart, A Compass for the Voyage, A Binary View of Reality, and The War Without End — forthcoming books by David Rees Brown." },
+      { name: "description", content: "A Shoreline Without a Chart, now on Amazon, and the books to come: A Compass for the Voyage, A Binary View of Reality and The War Without End. By David Rees Brown." },
       { property: "og:title", content: "The Bindery — Books by David Rees Brown" },
-      { property: "og:description", content: "Collected essays from The Reading Room, in preparation. Subscribe on Substack for publication news." },
+      { property: "og:description", content: "A Shoreline Without a Chart is out now in paperback on Amazon. More books are in preparation." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -60,7 +60,7 @@ function BooksPage() {
               {canPurchaseBook(b) && b.kindleUrl && <a href={b.kindleUrl} {...ext} className="btn btn-secondary">Kindle edition <span aria-hidden="true">↗</span></a>}
               {!canPurchaseBook(b) && <a href={substackSubscribe} {...ext} className="btn btn-primary leading-relaxed!">Subscribe on Substack to hear when it is ready <span aria-hidden="true">↗</span></a>}
             </div>
-            {canPurchaseBook(b) && <p className="meta mt-4">Or see every title on <a href={SITE.amazonAuthor} {...ext}>David’s Amazon author page</a>.</p>}
+            {canPurchaseBook(b) && SITE.amazonAuthor && <p className="meta mt-4">Or see every title on <a href={SITE.amazonAuthor} {...ext}>David’s Amazon author page</a>.</p>}
           </div>
         </div>
       ))}

@@ -32,6 +32,6 @@
 - [x] Add Zenodo DOIs beside the papers that have them (2026-11-08): Papers 17, 19 and 21, shown on the /papers list and each paper's own page.
 
 ## Still waiting on David
-- Real Amazon links: `SITE.amazonBook`, `SITE.amazonKindle`, `SITE.amazonAuthor` in src/config/site.ts are still placeholders.
+- Amazon links: the Shoreline paperback is live (`SITE.amazonBook`). `SITE.amazonKindle` and `SITE.amazonAuthor` in src/config/site.ts are empty, and hidden on the site, until those pages exist.
 - Whether the Substack tagline "Essays on physics, power, and the money behind both. For the fans, not the players." should be used anywhere on the site.
 - Confirm the shelf filing chosen for the 93 collection essays, and whether in-text references like "No. 67" should be renumbered to match the site's RR numbers (file No. n = RR n+1).

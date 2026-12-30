@@ -7,8 +7,9 @@ import { essaysQuery } from "@/lib/essays.query";
 import { LETTER } from "@/content/letter";
 import { Star } from "@/components/site/Marks";
 import { Sky } from "@/components/site/Sky";
-import { populatedShelves } from "@/lib/site-presentation";
+import { canPurchaseBook, populatedShelves } from "@/lib/site-presentation";
 import { PensamientoBand } from "@/components/site/PensamientoBand";
+import { BOOKS } from "@/content/books";
 import { HIGHLIGHTS } from "@/content/highlights";
 import { DailyEssayBand } from "@/components/site/DailyEssayBand";
 
@@ -55,6 +56,7 @@ function Index() {
   const feat = featuredOf(essays);
   const recent = byNewestOf(essays).filter((e) => e.slug !== feat.slug && e.slug !== "welcome-to-the-reading-room").slice(0, 3);
   const shelfName = { science: "Science", philosophy: "Philosophy", reflections: "Reflections" };
+  const newBook = BOOKS.find(canPurchaseBook);
   const visibleShelves = populatedShelves(essays).map((shelf) => shelf.slug);
 
   return (
@@ -82,6 +84,25 @@ function Index() {
           </div>
         </div>
       </div>
+
+      {newBook && (
+        <section className="sec wrap" aria-labelledby="book-h">
+          <div className="featured is-solo">
+            <div className="feat-text">
+              <p className="label gold">Just released · Now on Amazon</p>
+              <h2 id="book-h" className="feat-title">
+                <Link to="/books" style={{ textDecoration: "none" }}>{newBook.title}</Link>
+              </h2>
+              <p className="mt-4 font-display text-[22px] italic leading-snug text-navy/75">{newBook.subtitle}</p>
+              <p className="meta" style={{ marginTop: 18 }}>{newBook.formats.join(" · ")}</p>
+              <div className="actions">
+                {newBook.amazonUrl && <a href={newBook.amazonUrl} {...ext} className="btn btn-primary">Buy on Amazon <span aria-hidden="true">↗</span></a>}
+                <Link to="/books" className="btn btn-secondary">About the book <span className="arr" aria-hidden="true">→</span></Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="sec wrap" aria-labelledby="feat-h">
         <div className="featured is-solo">
@@ -146,7 +167,7 @@ function Index() {
             {visibleShelves.includes("reflections") && <ShelfSpine shelf="reflections" cls="sp-slate" star="#E7D3A8" n={countOnIn(essays, "reflections")} />}
             <span className="spine dec d3" aria-hidden="true" />
             <Link to="/books" className="spine sp-gold">
-              <span className="band" /><Star fill="#071D30" className="em" /><span className="t">The Books</span><span className="c">In preparation</span><span className="band" />
+              <span className="band" /><Star fill="#071D30" className="em" /><span className="t">The Books</span><span className="c">{newBook ? "Now on Amazon" : "In preparation"}</span><span className="band" />
             </Link>
             <span className="spine dec d4" aria-hidden="true" />
             <span className="spine dec d5" aria-hidden="true" />

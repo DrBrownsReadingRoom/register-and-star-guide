@@ -1,8 +1,10 @@
 export const SITE = {
   substack: "https://davidrbrown1.substack.com",
-  amazonBook: "https://www.amazon.com/dp/YOUR-ASIN",
-  amazonKindle: "https://www.amazon.com/dp/YOUR-KINDLE-ASIN",
-  amazonAuthor: "https://www.amazon.com/author/YOUR-AUTHOR-ID",
+  /** A Shoreline Without a Chart, paperback. */
+  amazonBook: "https://www.amazon.com/dp/B0HX35XCCT",
+  /** Leave empty until the page exists; the site hides the link while it is empty. */
+  amazonKindle: "",
+  amazonAuthor: "",
 };
 
 export const substackPost = (slug: string) => `${SITE.substack}/p/${slug}`;
