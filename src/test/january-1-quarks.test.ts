@@ -8,8 +8,8 @@ describe("January 1 catch-up: Brain Quarks 321–377", () => {
     expect(added.map((p) => Number(p.no))).toEqual(Array.from({ length: 57 }, (_, i) => 321 + i));
   });
 
-  it("ends with the unsparing insight quark", () => {
-    expect(PENSAMIENTOS.at(-1)?.text).toBe("Make any decision, but make it with unsparing insight.");
+  it("ends with the reformer quark", () => {
+    expect(PENSAMIENTOS.at(-1)?.text).toBe("Funny how reforms always benefit the reformer first.");
   });
 
   it("keeps every quark number unique", () => {
