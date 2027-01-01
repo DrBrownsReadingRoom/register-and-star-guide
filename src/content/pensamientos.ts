@@ -386,7 +386,8 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "374", "text": "Existence is experienced. Life is invented.", "added": "2027-01-01"},
   {"no": "375", "text": "Purpose belongs to consciousness, not existence.", "added": "2027-01-01"},
   {"no": "376", "text": "The only certain Life is the one we’re in, and even that’s fairly uncertain.", "added": "2027-01-01"},
-  {"no": "377", "text": "Holy Grails must first exist for you to search for them.", "added": "2027-01-01"}
+  {"no": "377", "text": "Holy Grails must first exist for you to search for them.", "added": "2027-01-01"},
+  {"no": "378", "text": "A weapon is a weapon. Its target is a decision.", "added": "2027-01-01"}
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
