@@ -19,7 +19,7 @@ describe("No. 170 One Rule for Everything, Paper 52, Brain Quarks 311–320", ()
   });
 
   it("adds Brain Quarks 311–320 linked only to essays that exist", () => {
-    const added = PENSAMIENTOS.filter((p) => Number(p.no) >= 311);
+    const added = PENSAMIENTOS.filter((p) => Number(p.no) >= 311 && Number(p.no) <= 320);
     expect(added).toHaveLength(10);
     for (const line of added) if (line.essaySlug) expect(library.some((e) => e.slug === line.essaySlug)).toBe(true);
   });
