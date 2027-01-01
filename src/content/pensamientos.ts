@@ -388,7 +388,9 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "376", "text": "The only certain Life is the one we’re in, and even that’s fairly uncertain.", "added": "2027-01-01"},
   {"no": "377", "text": "Holy Grails must first exist for you to search for them.", "added": "2027-01-01"},
   {"no": "378", "text": "A weapon is a weapon. Its target is a decision.", "added": "2027-01-01"},
-  {"no": "379", "text": "Men can assimilate information and turn it to profit, they cannot be what they aren’t.", "added": "2027-01-01"}
+  {"no": "379", "text": "Men can assimilate information and turn it to profit, they cannot be what they aren’t.", "added": "2027-01-01"},
+  {"no": "380", "text": "Each person has the right to change himself, not his neighbor.", "added": "2027-01-01"},
+  {"no": "381", "text": "Make any decision, but make it with unsparing insight.", "added": "2027-01-01"}
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
