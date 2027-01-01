@@ -3,8 +3,8 @@ import { dailyPensamiento, newestPensamientos, PENSAMIENTOS } from "@/content/pe
 import { findPaper } from "@/content/papers";
 
 describe("Pensamientos", () => {
-  it("holds 382 unique lines from David's collection, keeping existing numbers stable", () => {
-    expect(PENSAMIENTOS).toHaveLength(382);
+  it("holds 383 unique lines from David's collection, keeping existing numbers stable", () => {
+    expect(PENSAMIENTOS).toHaveLength(383);
     expect(PENSAMIENTOS[0]?.text).toBe("Intelligence should always be respected, no matter what form it comes in.");
     expect(PENSAMIENTOS[157]?.no).toBe("158");
     expect(PENSAMIENTOS[157]?.text).toBe("Not to be wise. To be made wise.");
@@ -18,23 +18,23 @@ describe("Pensamientos", () => {
   });
 
   it("keeps the full-collection choice identical throughout an odd UTC day", () => {
-    expect(dailyPensamiento(new Date("2026-11-24T00:00:00Z"))?.no).toBe("286");
-    expect(dailyPensamiento(new Date("2026-11-24T23:59:59Z"))?.no).toBe("286");
+    expect(dailyPensamiento(new Date("2026-11-24T00:00:00Z"))?.no).toBe("364");
+    expect(dailyPensamiento(new Date("2026-11-24T23:59:59Z"))?.no).toBe("364");
   });
 
   it("selects from the twelve newest thoughts on even UTC days", () => {
-    expect(dailyPensamiento(new Date("2026-11-25T00:00:00Z"))?.no).toBe("371");
-    expect(dailyPensamiento(new Date("2026-11-25T23:59:59Z"))?.no).toBe("371");
+    expect(dailyPensamiento(new Date("2026-11-25T00:00:00Z"))?.no).toBe("372");
+    expect(dailyPensamiento(new Date("2026-11-25T23:59:59Z"))?.no).toBe("372");
   });
 
   it("handles leap years and the new year", () => {
-    expect(dailyPensamiento(new Date("2028-12-31T12:00:00Z"))?.no).toBe("256");
-    expect(dailyPensamiento(new Date("2029-01-01T00:00:00Z"))?.no).toBe("371");
+    expect(dailyPensamiento(new Date("2028-12-31T12:00:00Z"))?.no).toBe("116");
+    expect(dailyPensamiento(new Date("2029-01-01T00:00:00Z"))?.no).toBe("372");
     expect(dailyPensamiento(new Date("2026-10-22"), [])).toBeUndefined();
   });
 
   it("orders newest first and keeps accession order for equal dates", () => {
-    expect(newestPensamientos().slice(0, 3).map((line) => line.no)).toEqual(["382", "381", "380"]);
+    expect(newestPensamientos().slice(0, 3).map((line) => line.no)).toEqual(["383", "382", "381"]);
     const line = PENSAMIENTOS[0];
     if (!line) throw new Error("Missing thought");
     expect(newestPensamientos([...PENSAMIENTOS, { ...line, no: "159", added: "2027-01-02" }])[0]?.no).toBe("159");

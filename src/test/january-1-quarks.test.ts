@@ -8,8 +8,8 @@ describe("January 1 catch-up: Brain Quarks 321–377", () => {
     expect(added.map((p) => Number(p.no))).toEqual(Array.from({ length: 57 }, (_, i) => 321 + i));
   });
 
-  it("ends with the reformer quark", () => {
-    expect(PENSAMIENTOS.at(-1)?.text).toBe("Funny how reforms always benefit the reformer first.");
+  it("ends with the navigation quark", () => {
+    expect(PENSAMIENTOS.at(-1)?.text).toBe("Navigation uses observation to confirm your location and destination. Physics should be no different. Both use the heavens to help the earthbound.");
   });
 
   it("keeps every quark number unique", () => {
