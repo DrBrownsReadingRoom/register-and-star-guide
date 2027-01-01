@@ -8,8 +8,8 @@ describe("January 1 catch-up: Brain Quarks 321–377", () => {
     expect(added.map((p) => Number(p.no))).toEqual(Array.from({ length: 57 }, (_, i) => 321 + i));
   });
 
-  it("ends with the weapon quark", () => {
-    expect(PENSAMIENTOS.at(-1)?.text).toBe("A weapon is a weapon. Its target is a decision.");
+  it("ends with the quark on what men cannot be", () => {
+    expect(PENSAMIENTOS.at(-1)?.text).toBe("Men can assimilate information and turn it to profit, they cannot be what they aren’t.");
   });
 
   it("keeps every quark number unique", () => {
