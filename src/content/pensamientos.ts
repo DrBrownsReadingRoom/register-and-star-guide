@@ -392,7 +392,8 @@ export const PENSAMIENTOS: Pensamiento[] = [
   {"no": "380", "text": "Each person has the right to change himself, not his neighbor.", "added": "2027-01-01"},
   {"no": "381", "text": "Make any decision, but make it with unsparing insight.", "added": "2027-01-01"},
   {"no": "382", "text": "Funny how reforms always benefit the reformer first.", "added": "2027-01-01"},
-  {"no": "383", "text": "Navigation uses observation to confirm your location and destination. Physics should be no different. Both use the heavens to help the earthbound.", "added": "2027-01-01"}
+  {"no": "383", "text": "Navigation uses observation to confirm your location and destination. Physics should be no different. Both use the heavens to help the earthbound.", "added": "2027-01-01"},
+  {"no": "384", "text": "Nothing chooses its own beginning. Everything confronts a reality it didn’t make.", "added": "2027-01-02"}
 ];
 
 /** Alternate the newest twelve thoughts with the full collection, shared by every visitor in UTC. */
